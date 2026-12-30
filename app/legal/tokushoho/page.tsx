@@ -13,7 +13,9 @@ export default function TokushohoPage() {
       lead="JLPT PASS N3・N2の販売条件・提供条件を表示しています。"
     >
       <LegalRow label="販売事業者">株式会社アウトインプラス</LegalRow>
-      <LegalRow label="運営責任者">高野 倫之</LegalRow>
+      <LegalRow label="代表取締役">森みな子</LegalRow>
+      <LegalRow label="販売責任者">森みな子</LegalRow>
+      <LegalRow label="運営責任者">森みな子</LegalRow>
       <LegalRow label="所在地">東京都渋谷区道玄坂1-10-8 渋谷道玄坂東急ビル2F-C</LegalRow>
       <LegalRow label="電話番号">03-6820-3675</LegalRow>
       <LegalRow label="メールアドレス">support@outin-plus.com</LegalRow>
